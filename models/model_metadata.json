@@ -2,7 +2,7 @@
   "model_version": "1.0.0",
   "selected_model": "RandomForest",
   "dataset_name": "synthetic-demonstration-data",
-  "trained_at": "2026-12-13T15:42:01.550265+00:00",
+  "trained_at": "2026-12-13T21:48:01.491764+00:00",
   "features": [
     "source_port",
     "destination_port",
